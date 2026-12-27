@@ -375,8 +375,19 @@
           cancelAnimationFrame(animationId);
         }
 
-        player.score = 0;
-        computer.score = 0;
+        player.score++;
+
+if (player.score >= 5) {
+    window.location.href = "winning-screen/winning.html";
+    return;
+};
+        computer.score++;
+
+if (computer.score >= 5) {
+    alert("GAME OVER! COMPUTER WINS!");
+    location.reload();
+    return;
+}
 
         player.y =
           canvas.height / 2 -
