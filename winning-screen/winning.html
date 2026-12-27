@@ -1,1 +1,69 @@
-<h1>🏆 Congratulations! You Win!</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pong Game - Winner</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #263b63);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.winner-box {
+    background: #1e293b;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #00d9ff;
+    width: 80%;
+    max-width: 350px;
+}
+
+h1 {
+    color: #ffd700;
+    font-size: 32px;
+}
+
+.trophy {
+    font-size: 65px;
+}
+
+p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+button {
+    background: #00c896;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="winner-box">
+    <div class="trophy">🏆</div>
+    <h1>YOU WIN!</h1>
+    <p>Congratulations!</p>
+    <p>You defeated the computer.</p>
+    <button onclick="location.href='../welcome.html'">
+        Play Again
+    </button>
+</div>
+</body>
+</html>
+
